@@ -21,7 +21,6 @@ The Electrohub Sales Dashboard is a multi-page Power BI solution that transforms
 ### 🏆 Top / Bottom 5 Analysis
 
 * Top & Bottom 5 Products by:
-
   * Net Sales
   * Units Sold
   * Profit
@@ -30,7 +29,6 @@ The Electrohub Sales Dashboard is a multi-page Power BI solution that transforms
 
 * Compare two custom time periods
 * Analyze:
-
   * Net Sales
   * Profit
   * Units Sold
@@ -82,3 +80,14 @@ Built using a **Star Schema** consisting of:
 * Star Schema Data Modeling
 * Interactive Charts, Maps, Tables & KPIs
 
+## 📂 Project Files
+
+- **Power BI Dashboard (.pbix)**  
+  [Download/View Dashboard](https://github.com/PR-Tripathi/Electrohub-Sales-Dashboard/blob/main/Electrohub%20Sales%20Dashboard.pbix)
+
+- **Dashboard Screenshot**  
+  [View Image](https://github.com/PR-Tripathi/Electrohub-Sales-Dashboard/blob/main/Electrohub-Sales-dashboard.png)
+
+## 📸 Dashboard Preview
+
+![Electrohub Sales Dashboard](https://raw.githubusercontent.com/PR-Tripathi/Electrohub-Sales-Dashboard/main/Electrohub-Sales-dashboard.png)
